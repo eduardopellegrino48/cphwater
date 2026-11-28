@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "updated_at_utc": "2026-11-28T12:36:37.114Z",
-  "updated_at_copenhagen": "2026-11-28 13:36:37",
+  "updated_at_utc": "2026-11-28T20:40:38.475Z",
+  "updated_at_copenhagen": "2026-11-28 21:40:38",
   "note": "Weather and marine-condition data. This is not official bacteriological bathing-water quality.",
   "sources": [
     "https://api.open-meteo.com/v1/forecast",
@@ -15,15 +15,13 @@
       "longitude": 12.5985,
       "status": "live",
       "water_temperature": 6,
-      "air_temperature": null,
-      "wind_speed": null,
+      "air_temperature": 3,
+      "wind_speed": 8.3,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
       },
-      "errors": [
-        "weather: fetch failed"
-      ]
+      "errors": []
     },
     {
       "id": "refshaleoen",
@@ -32,15 +30,13 @@
       "longitude": 12.6128,
       "status": "live",
       "water_temperature": 6,
-      "air_temperature": null,
-      "wind_speed": null,
+      "air_temperature": 2,
+      "wind_speed": 9.2,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
       },
-      "errors": [
-        "weather: fetch failed"
-      ]
+      "errors": []
     },
     {
       "id": "indre-by",
@@ -49,15 +45,13 @@
       "longitude": 12.5789,
       "status": "live",
       "water_temperature": 6,
-      "air_temperature": null,
-      "wind_speed": null,
+      "air_temperature": 2,
+      "wind_speed": 6.5,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
       },
-      "errors": [
-        "weather: fetch failed"
-      ]
+      "errors": []
     },
     {
       "id": "islands-brygge",
@@ -66,15 +60,13 @@
       "longitude": 12.5794,
       "status": "live",
       "water_temperature": 6,
-      "air_temperature": null,
-      "wind_speed": null,
+      "air_temperature": 2,
+      "wind_speed": 6.6,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
       },
-      "errors": [
-        "weather: fetch failed"
-      ]
+      "errors": []
     },
     {
       "id": "amager-strandpark",
@@ -83,15 +75,13 @@
       "longitude": 12.6412,
       "status": "live",
       "water_temperature": 6,
-      "air_temperature": null,
-      "wind_speed": null,
+      "air_temperature": 2,
+      "wind_speed": 8.5,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
       },
-      "errors": [
-        "weather: fetch failed"
-      ]
+      "errors": []
     },
     {
       "id": "kbh-sv",
@@ -100,15 +90,13 @@
       "longitude": 12.5485,
       "status": "live",
       "water_temperature": 6,
-      "air_temperature": null,
-      "wind_speed": null,
+      "air_temperature": 2,
+      "wind_speed": 7.2,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
       },
-      "errors": [
-        "weather: fetch failed"
-      ]
+      "errors": []
     }
   ]
 }

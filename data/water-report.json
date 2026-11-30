@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "updated_at_utc": "2026-11-29T18:25:02.894Z",
-  "updated_at_copenhagen": "2026-11-29 19:25:02",
+  "updated_at_utc": "2026-11-30T00:34:23.103Z",
+  "updated_at_copenhagen": "2026-11-30 01:34:23",
   "note": "Weather and marine-condition data. This is not official bacteriological bathing-water quality.",
   "sources": [
     "https://api.open-meteo.com/v1/forecast",
@@ -15,8 +15,8 @@
       "longitude": 12.5985,
       "status": "live",
       "water_temperature": 6,
-      "air_temperature": 2,
-      "wind_speed": 8.3,
+      "air_temperature": 3,
+      "wind_speed": 4.4,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -30,8 +30,8 @@
       "longitude": 12.6128,
       "status": "live",
       "water_temperature": 6,
-      "air_temperature": 2,
-      "wind_speed": 9,
+      "air_temperature": 3,
+      "wind_speed": 4.6,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -46,7 +46,7 @@
       "status": "live",
       "water_temperature": 6,
       "air_temperature": 2,
-      "wind_speed": 7.2,
+      "wind_speed": 3.9,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -61,7 +61,7 @@
       "status": "live",
       "water_temperature": 6,
       "air_temperature": 2,
-      "wind_speed": 7.4,
+      "wind_speed": 4,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -76,7 +76,7 @@
       "status": "live",
       "water_temperature": 6,
       "air_temperature": 2,
-      "wind_speed": 8.9,
+      "wind_speed": 4.4,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -91,7 +91,7 @@
       "status": "live",
       "water_temperature": 6,
       "air_temperature": 2,
-      "wind_speed": 8.2,
+      "wind_speed": 4.8,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"

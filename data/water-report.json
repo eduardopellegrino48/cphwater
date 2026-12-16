@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "updated_at_utc": "2026-12-16T10:43:42.093Z",
-  "updated_at_copenhagen": "2026-12-16 11:43:42",
+  "updated_at_utc": "2026-12-16T20:06:38.435Z",
+  "updated_at_copenhagen": "2026-12-16 21:06:38",
   "note": "Weather and marine-condition data. This is not official bacteriological bathing-water quality.",
   "sources": [
     "https://api.open-meteo.com/v1/forecast",
@@ -16,7 +16,7 @@
       "status": "live",
       "water_temperature": 4,
       "air_temperature": 9,
-      "wind_speed": 6.8,
+      "wind_speed": 7,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -30,8 +30,8 @@
       "longitude": 12.6128,
       "status": "live",
       "water_temperature": 4,
-      "air_temperature": 9,
-      "wind_speed": 7.2,
+      "air_temperature": 8,
+      "wind_speed": 7.4,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -46,7 +46,7 @@
       "status": "live",
       "water_temperature": 4,
       "air_temperature": 9,
-      "wind_speed": 6.1,
+      "wind_speed": 6.3,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -61,7 +61,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 8,
-      "wind_speed": 6.3,
+      "wind_speed": 6.5,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -76,7 +76,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 8,
-      "wind_speed": 6.9,
+      "wind_speed": 7,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -91,7 +91,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 8,
-      "wind_speed": 6.5,
+      "wind_speed": 6.9,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"

@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "updated_at_utc": "2026-12-18T14:34:04.060Z",
-  "updated_at_copenhagen": "2026-12-18 15:34:04",
+  "updated_at_utc": "2026-12-18T19:24:06.833Z",
+  "updated_at_copenhagen": "2026-12-18 20:24:06",
   "note": "Weather and marine-condition data. This is not official bacteriological bathing-water quality.",
   "sources": [
     "https://api.open-meteo.com/v1/forecast",
@@ -16,7 +16,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 6,
-      "wind_speed": 7.8,
+      "wind_speed": 6.4,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -31,7 +31,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 6,
-      "wind_speed": 8.4,
+      "wind_speed": 7,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -46,7 +46,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 6,
-      "wind_speed": 6.9,
+      "wind_speed": 5.5,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -61,7 +61,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 6,
-      "wind_speed": 7.1,
+      "wind_speed": 5.6,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -76,7 +76,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 6,
-      "wind_speed": 8.2,
+      "wind_speed": 6.7,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -91,7 +91,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 6,
-      "wind_speed": 7.7,
+      "wind_speed": 5.8,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"

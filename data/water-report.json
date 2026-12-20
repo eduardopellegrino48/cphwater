@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "updated_at_utc": "2026-12-19T23:40:21.398Z",
-  "updated_at_copenhagen": "2026-12-20 00:40:21",
+  "updated_at_utc": "2026-12-20T03:03:12.258Z",
+  "updated_at_copenhagen": "2026-12-20 04:03:12",
   "note": "Weather and marine-condition data. This is not official bacteriological bathing-water quality.",
   "sources": [
     "https://api.open-meteo.com/v1/forecast",
@@ -15,8 +15,8 @@
       "longitude": 12.5985,
       "status": "live",
       "water_temperature": 5,
-      "air_temperature": 5,
-      "wind_speed": 6.6,
+      "air_temperature": 6,
+      "wind_speed": 5.8,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -31,7 +31,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 5,
-      "wind_speed": 7.2,
+      "wind_speed": 6.1,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -46,7 +46,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 6,
-      "wind_speed": 4.8,
+      "wind_speed": 4.7,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -61,7 +61,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 6,
-      "wind_speed": 4.9,
+      "wind_speed": 4.7,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -76,7 +76,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 5,
-      "wind_speed": 6.1,
+      "wind_speed": 5.5,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
@@ -91,7 +91,7 @@
       "status": "live",
       "water_temperature": 5,
       "air_temperature": 5,
-      "wind_speed": 5.1,
+      "wind_speed": 4.9,
       "source": {
         "weather": "Open-Meteo Forecast API",
         "marine": "Open-Meteo Marine API"
